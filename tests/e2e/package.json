@@ -1,0 +1,28 @@
+{
+  "name": "lims-e2e-tests",
+  "version": "1.0.0",
+  "description": "E2E tests for Neural Nest LIMS",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:auth": "playwright test auth.spec.ts",
+    "test:sample": "playwright test sample-workflow.spec.ts",
+    "test:results": "playwright test results-entry.spec.ts",
+    "test:reports": "playwright test reports.spec.ts",
+    "test:bulk": "playwright test bulk-concurrent.spec.ts",
+    "test:all": "playwright test --reporter=html",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@faker-js/faker": "^8.3.1",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

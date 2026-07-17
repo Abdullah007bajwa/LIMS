@@ -1,0 +1,76 @@
+# ==========================================
+# Neural Nest LIMS Root Gitignore
+# ==========================================
+
+# --- Python / Backend (windows-port & .venv) ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+env/
+*.log
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# --- Flutter / Dart Frontend (ui) ---
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+ui/build/
+ui/.dart_tool/
+ui/.flutter-plugins
+ui/.flutter-plugins-dependencies
+ui/.packages
+*.pub
+*.lock
+!ui/pubspec.lock
+!tests/e2e/pnpm-lock.yaml
+
+# --- Node / Playwright E2E (tests/e2e) ---
+node_modules/
+tests/e2e/node_modules/
+tests/e2e/test-results/
+tests/e2e/playwright-report/
+tests/e2e/test-logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Editors / IDEs ---
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*.user
+*.userosscache
+*.sln.docstates
+ui/.idea/
+ui/.vscode/
+windows-port/.idea/
+windows-port/.vscode/
+tests/e2e/.idea/
+tests/e2e/.vscode/
+
+# --- OS Specific ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
